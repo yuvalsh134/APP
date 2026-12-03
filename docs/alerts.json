@@ -1,6 +1,6 @@
 {
-  "scan_time": "2026-12-02 18:53:43",
-  "scan_duration_sec": 9,
+  "scan_time": "2026-12-03 23:02:42",
+  "scan_duration_sec": 7,
   "stats": {
     "total_scanned": 70,
     "ok": 52,
@@ -12,18 +12,18 @@
   "alerts": [
     {
       "ticker": "ACM",
-      "price": 84.47,
+      "price": 83.71,
       "market_cap": 10950708604.0,
       "rev_growth": -6.46,
       "rev_qtr_count": "1/4",
       "eps_qtr_count": "2/4",
-      "ath_dist": 37.67,
-      "vwap": 77.4668,
+      "ath_dist": 38.23,
+      "vwap": 77.4033,
       "pe": 30.21,
       "roe": 0.0562,
-      "volume": 397331,
-      "avg_volume_20": 1735696,
-      "rs_rating": 74.9,
+      "volume": 1299370,
+      "avg_volume_20": 1797118,
+      "rs_rating": 73.2,
       "two_lower_shadow": false,
       "high_vol_strong_close": false,
       "category": "BUY RSI"
