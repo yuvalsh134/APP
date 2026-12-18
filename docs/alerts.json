@@ -1,13 +1,13 @@
 {
-  "scan_time": "2026-12-17 03:50:46",
-  "scan_duration_sec": 1,
+  "scan_time": "2026-12-18 02:50:39",
+  "scan_duration_sec": 12,
   "stats": {
     "total_scanned": 70,
-    "ok": 0,
+    "ok": 53,
     "no_history": 12,
     "no_financials": 0,
-    "no_data": 0,
-    "error": 58
+    "no_data": 5,
+    "error": 0
   },
   "alerts": []
 }
