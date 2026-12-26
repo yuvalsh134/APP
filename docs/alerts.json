@@ -1,13 +1,50 @@
 {
-  "scan_time": "2026-12-25 03:29:20",
-  "scan_duration_sec": 0,
+  "scan_time": "2026-12-26 03:26:05",
+  "scan_duration_sec": 8,
   "stats": {
     "total_scanned": 70,
-    "ok": 0,
+    "ok": 53,
     "no_history": 12,
     "no_financials": 0,
-    "no_data": 0,
-    "error": 58
+    "no_data": 5,
+    "error": 0
   },
-  "alerts": []
+  "alerts": [
+    {
+      "ticker": "AAMI",
+      "price": 81.84,
+      "market_cap": 2904509784.0,
+      "rev_growth": 27.93,
+      "rev_qtr_count": "4/4",
+      "eps_qtr_count": "3/4",
+      "ath_dist": 18.69,
+      "vwap": 76.9005,
+      "pe": 33.91,
+      "roe": 0.3255,
+      "volume": 147500,
+      "avg_volume_20": 340475,
+      "rs_rating": 87.2,
+      "two_lower_shadow": false,
+      "high_vol_strong_close": false,
+      "category": "EMA200 SUPPORT"
+    },
+    {
+      "ticker": "AAME",
+      "price": 1.69,
+      "market_cap": 34471268.0,
+      "rev_growth": 11.8,
+      "rev_qtr_count": "4/4",
+      "eps_qtr_count": "3/4",
+      "ath_dist": 54.45,
+      "vwap": 1.4272,
+      "pe": 4.04,
+      "roe": 0.0106,
+      "volume": 5400,
+      "avg_volume_20": 50620,
+      "rs_rating": 68.6,
+      "two_lower_shadow": false,
+      "high_vol_strong_close": false,
+      "category": "BUY RSI"
+    }
+  ]
 }
